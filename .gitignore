@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+revision/fits/*.fits
+revision/pantheon/*.dat
+short_paper/Plates.aux
+short_paper/Plates.log
+short_paper/Plates.pdf

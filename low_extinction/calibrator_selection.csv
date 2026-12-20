@@ -1,0 +1,51 @@
+id,SN,host,D,AV,EBV,c,MW,BV,original,common50,measured,low,strict,intermediate,loose,av_measured,av50,av30,ebv_measured,ebv15,ebv10,low_MW,low_blue,color_measured,blue,symmetric,both_available,both_low,av_first,ebv_first,why
+2011FE,2011fe,M101,6.749282576133,0.184,0.068,-0.0702475,0.00758935,0.007999999999999,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,selected
+1989B,1989B,M66,11.05226963735,1.049,,,,0.364,False,True,True,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,AV high
+1998BU,1998bu,M96,11.53058845258,1.006,,,,0.345,False,True,True,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,AV high
+2013AA,2013aa,N5643,12.80461192137,,,-0.1310505,0.14605,-0.078,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,no host estimate
+2017CBV,2017cbv,N5643,12.80461192137,,-0.02,-0.1108315,0.14511,0.018,True,True,True,True,True,True,True,False,False,False,True,True,True,False,True,True,True,False,False,False,True,True,selected
+1981B,1981B,N4536,14.75531654691,0.253,,-0.005137,0.0157149,0.068,True,True,True,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,False,False,True,True,selected
+2012CG,2012cg,N4424,14.76381283509,0.182,0.188,0.1116,0.0177724,0.071,True,True,True,False,False,False,True,True,True,True,True,False,False,False,False,True,False,False,True,False,True,False,E(B-V) high
+1994D,1994D,N4526,15.80707346279,0.074,,-0.111684,0.0191036,-0.047,False,True,True,True,True,True,True,True,True,True,False,False,False,True,True,True,True,False,False,False,True,True,selected
+2021PIT,2021pit,N1448,18.19146546269,,,0.072389,0.012255,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2001EL,2001el,N1448,18.19146546269,0.589,0.322,0.074105,0.012219,0.144,True,True,True,False,False,False,False,True,False,False,True,False,False,False,False,True,True,True,True,False,False,False,both high
+2007ON,2007on,N1404,18.70988912993,0.24,,-0.007526,0.00991396,0.116,False,True,True,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,False,False,True,True,selected
+2011IV,2011iv,N1404,18.70988912993,0.357,,-0.056402,0.00980387,0.031,False,True,True,True,False,True,True,True,True,False,False,False,False,True,True,True,True,True,False,False,True,True,selected
+2005DF,2005df,N1559,19.08770906334,,0.134,-0.0681775,0.025672,,True,True,True,True,False,False,True,False,False,False,True,True,False,True,True,True,True,True,False,False,True,True,selected
+2012FR,2012fr,N1365,19.12046856607,0.015,0.082,0.0056605,0.0175479,0.013,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,selected
+2015F,2015F,N2442,19.52084130609,,0.12,-0.012284,0.17476,0.058,True,True,True,True,False,True,True,False,False,False,True,True,False,False,True,True,True,True,False,False,True,True,selected
+1980N,1980N,N1316,19.5547141423,0.177,,-0.010995,0.0179674,0.07,False,True,True,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,False,False,True,True,selected
+1981D,1981D,N1316,19.5547141423,0.391,,0.1611,0.0179969,0.173,False,True,True,True,False,True,True,True,True,False,False,False,False,True,False,True,False,False,False,False,True,True,selected
+2006DD,2006dd,N1316,19.5547141423,0.302,,0.021185,0.0179706,-0.088,False,True,True,True,False,True,True,True,True,False,False,False,False,True,True,True,True,True,False,False,True,True,selected
+2013DY,2013dy,N7250,21.217711057,,0.168,0.0713135,0.13193,0.209,True,True,True,False,False,False,True,False,False,False,True,False,False,False,False,True,True,True,False,False,False,False,E(B-V) high
+2011BY,2011by,N3972,21.24949096362,,0.099,0.011283,0.0120014,-0.006,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,True,True,True,False,False,True,True,selected
+2007SR,2007sr,N4038,21.67298026777,0.33,,0.0320045,0.0404781,0.145,True,True,True,True,False,True,True,True,True,False,False,False,False,True,True,True,True,True,False,False,True,True,selected
+1998AQ,1998aq,N3982,22.15636601344,,,-0.118814,0.0121395,-0.104,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,no host estimate
+1990N,1990N,N4639,23.07536242735,0.168,,-0.00619,0.0222809,0.066,True,True,True,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,False,False,True,True,selected
+2007AF,2007af,N5584,23.29386970285,0.323,0.194,-0.00497275,0.0336987,0.065,True,True,True,False,False,False,True,True,True,False,True,False,False,False,False,True,True,True,True,False,True,False,E(B-V) high
+2012HT,2012ht,N3447,24.61339333595,,0.11,-0.0969915,0.0251619,-0.016,True,True,True,True,False,True,True,False,False,False,True,True,False,True,True,True,True,True,False,False,True,True,selected
+2018GV,2018gv,N2525,25.73348059404,,,-0.09719066666667,0.0498206,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+1994AE,1994ae,N3370,26.59797239146,0.308,,-0.072951,0.0264098,0.06,True,True,True,True,False,True,True,True,True,False,False,False,False,True,True,True,True,True,False,False,True,True,selected
+2017ERP,2017erp,N5861,27.8675334368,,,0.05437566666667,0.0926627,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2019NP,2019np,N3254,29.31895796849,,,-0.026616,0.0172714,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2005CF,2005cf,N5917,29.77135016774,,0.112,-0.04492,0.083778,0.005000000000001,True,True,True,True,False,True,True,False,False,False,True,True,False,True,True,True,True,True,False,False,True,True,selected
+1995AL,1995al,N3021,31.12064079943,0.356,,0.036406,0.0116153,0.138,True,True,True,True,False,True,True,True,True,False,False,False,False,True,True,True,True,True,False,False,True,True,selected
+1998DH,1998dh,N7541,31.68462204105,,,0.034208,0.0578805,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2002FK,2002fk,N1309,32.28111529056,0.102,0.039,-0.123181,0.0343793,-0.091,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,selected
+2009IG,2009ig,N1015,33.04064607393,,,-0.036233,0.0277271,0.102,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+1997BP,1997bp,N4680,33.13969681611,0.479,,0.11503,0.0380864,,True,True,True,True,False,False,True,True,True,False,False,False,False,True,False,True,False,False,False,False,True,True,selected
+2001BG,2001bg,N2608,33.31183302085,,,0.097961,0.0336845,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2015SO,ASASSN-15so,N3583,36.42072031793,,,-0.055198,0.01263,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2005W,2005W,N0691,36.82972964798,,,0.08768,0.0615037,0.171,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2003DU,2003du,U9391,37.20476201719,,-0.002,-0.1247066666667,0.00861887,-0.073,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,True,True,False,False,False,True,True,selected
+2006D,2006D,M1337,39.01202832689,,0.133,-0.02705,0.0393002,0.098,True,True,True,True,False,False,True,False,False,False,True,True,False,True,True,True,True,True,False,False,True,True,selected
+1999CP,1999cp,N5468,39.9234365639,,,-0.0768705,0.0211185,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2002CR,2002cr,N5468,39.9234365639,,,-0.0510585,0.0211742,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2021HPR,2021hpr,N3147,40.77073406705,,,0.045569,0.0209058,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+1997BQ,1997bq,N3147,40.77073406705,,,0.085938,0.0215171,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2008FV,2008fv,N3147,40.77073406705,,0.197,0.11153,0.0206824,,True,True,True,False,False,False,True,False,False,False,True,False,False,False,False,True,False,False,False,False,False,False,E(B-V) high
+2009Y,2009Y,N5728,41.56698558859,,0.172,0.1042863333333,0.0873928,0.146,True,True,True,False,False,False,True,False,False,False,True,False,False,False,False,True,False,False,False,False,False,False,E(B-V) high
+2002DP,2002dp,N7678,43.42587029646,,,0.0420145,0.0420618,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2006BH,2006bh,N7329,44.57573684653,,-0.015,-0.095147,0.0228622,-0.01,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,True,True,True,False,False,True,True,selected
+1999DQ,1999dq,N0976,55.23298704873,,,-0.008752,0.0938371,,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,no host estimate
+2007A,2007A,N0105,80.54684444491,,0.252,0.0900125,0.0633909,0.201,True,True,True,False,False,False,False,False,False,False,True,False,False,False,False,True,True,True,False,False,False,False,E(B-V) high

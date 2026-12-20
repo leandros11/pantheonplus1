@@ -1,0 +1,25 @@
+% Standalone vector plates from the same five TikZ source files as the article.
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,tikz}
+\pagestyle{empty}
+\hoffset=-1in
+\voffset=-1in
+\newsavebox{\plate}
+\newcommand{\emit}[1]{%
+  \sbox{\plate}{\input{#1}\unskip}%
+  \paperwidth=\dimexpr\wd\plate+2pt\relax
+  \paperheight=\dimexpr\ht\plate+\dp\plate+2pt\relax
+  \ifdefined\pdfpagewidth
+    \pdfpagewidth=\paperwidth \pdfpageheight=\paperheight
+  \fi
+  \typeout{Plate #1 size \the\paperwidth,\the\paperheight}
+  \shipout\vbox{\offinterlineskip\ifdefined\XeTeXversion\special{papersize=\the\paperwidth,\the\paperheight}\fi\kern1pt\hbox{\kern1pt\usebox{\plate}\kern1pt}\kern1pt}%
+}
+\begin{document}
+\emit{Fig_Hosts.tex}
+\emit{Fig_Profiles.tex}
+\emit{Fig_Cohorts.tex}
+\emit{Fig_Fornax.tex}
+\emit{Fig_Joint.tex}
+\end{document}

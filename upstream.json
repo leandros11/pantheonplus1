@@ -1,0 +1,32 @@
+[
+  {
+    "path": "revision/fits/allc_shoes_ceph_topantheonwt6.0_112221.fits",
+    "url": "https://media.githubusercontent.com/media/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/SH0ES_Data/allc_shoes_ceph_topantheonwt6.0_112221.fits",
+    "bytes": 48781440,
+    "sha256": "a42778672d25df7a559bd2949b1e412b99b2e35dd9a36895f6b38828be019172"
+  },
+  {
+    "path": "revision/fits/alll_shoes_ceph_topantheonwt6.0_112221.fits",
+    "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/SH0ES_Data/alll_shoes_ceph_topantheonwt6.0_112221.fits",
+    "bytes": 659520,
+    "sha256": "9a2ce872dd20ed4fdf5005ce62a805d3eefbbb0b20b0c614013e7c0094009db8"
+  },
+  {
+    "path": "revision/fits/ally_shoes_ceph_topantheonwt6.0_112221.fits",
+    "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/SH0ES_Data/ally_shoes_ceph_topantheonwt6.0_112221.fits",
+    "bytes": 17280,
+    "sha256": "10bb034ca3fff53f6625c9fe47ebd054b37ef45d1140af1c766831cfa6871433"
+  },
+  {
+    "path": "revision/pantheon/Pantheon+SH0ES.dat",
+    "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/Pantheon+SH0ES.dat",
+    "bytes": 579283,
+    "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8"
+  },
+  {
+    "path": "revision/pantheon/Pantheon+SH0ES_HoytFixLowZbiasCorr.dat",
+    "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/Pantheon+SH0ES_HoytFixLowZbiasCorr.dat",
+    "bytes": 590500,
+    "sha256": "9df8095e11d33541b95aebce2dfce9ddd95da970b7ed8bc403835cfce517128b"
+  }
+]

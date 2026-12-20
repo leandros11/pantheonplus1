@@ -1,0 +1,3 @@
+method,b0,b_after,near_sets,far_sets,near_at_least_as_influential,far_at_least_as_influential,n,fixed_groups_close,Fornax_plus_any_three_far_close,separately_selected_close,separately_selected_same_drop_or_more
+Pantheon+,0.1105424539511,0.03364874655291,816,3654,2,4,50000,4e-05,0.00048,0.03418,0.03418
+SALT3,0.1118245877798,0.03869018116649,816,3654,1,1,50000,0.00012,0.00064,0.0563,0.0563

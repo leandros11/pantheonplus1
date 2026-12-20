@@ -1,0 +1,12 @@
+host,kind,mu,sigma,reference
+N5468,JAGB2,33.140,0.090,https://arxiv.org/pdf/2502.05259#page=12
+N5584,JAGB2,31.850,0.070,https://arxiv.org/pdf/2502.05259#page=12
+N2525,JAGB2,31.940,0.060,https://arxiv.org/pdf/2502.05259#page=12
+N3370,JAGB2,32.060,0.070,https://arxiv.org/pdf/2502.05259#page=12
+N5861,JAGB2,32.140,0.070,https://arxiv.org/pdf/2502.05259#page=12
+N5468,matched_HST_Cepheids,33.058,0.052,https://arxiv.org/pdf/2408.11770#page=24
+N5584,matched_HST_Cepheids,31.828,0.037,https://arxiv.org/pdf/2408.11770#page=24
+N2525,TRGB_010,31.870,0.060,https://arxiv.org/pdf/2408.00065#page=7
+N5584,TRGB_010,31.950,0.080,https://arxiv.org/pdf/2408.00065#page=7
+N2525,TRGB_005,31.810,0.090,https://arxiv.org/pdf/2408.00065#page=7
+N5584,TRGB_005,31.800,0.110,https://arxiv.org/pdf/2408.00065#page=7
